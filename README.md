@@ -311,6 +311,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Dhruv0551/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Dhruv0551/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Dhruv0551/DSA/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Dhruv0551/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Backtracking
 |  |
 | ------- |
@@ -392,6 +393,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dhruv0551/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Dhruv0551/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/Dhruv0551/DSA/tree/master/2409-count-days-spent-together) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Dhruv0551/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Linked List
 |  |
 | ------- |
@@ -458,6 +460,7 @@
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Dhruv0551/DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dhruv0551/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Dhruv0551/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Dhruv0551/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
