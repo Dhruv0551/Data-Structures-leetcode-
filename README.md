@@ -108,6 +108,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Dhruv0551/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/Dhruv0551/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Dhruv0551/DSA/tree/master/3875-construct-uniform-parity-array-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Dhruv0551/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -372,6 +373,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Dhruv0551/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2256-minimum-average-difference](https://github.com/Dhruv0551/DSA/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Dhruv0551/DSA/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Dhruv0551/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Minimax
 |  |
 | ------- |
