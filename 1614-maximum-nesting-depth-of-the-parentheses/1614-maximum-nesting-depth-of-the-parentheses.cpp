@@ -1,17 +1,19 @@
 class Solution {
 public:
     int maxDepth(string s) {
-        int depthCount = 0;
-        int maxDepth = 0;
-        for(auto &c: s)
+        stack<char> st;
+        int maxLen = 0;
+
+        for(auto &x: s)
         {
-            if (c == '(')
+            if(x == '(') st.push(')');
+            else if(x == ')')
             {
-                depthCount++;
-                maxDepth = max(maxDepth, depthCount);
+                st.size() > maxLen ? maxLen = st.size() : NULL;
+                st.pop();
             }
-            else if(c == ')') depthCount--;
         }
-        return maxDepth;
+
+        return maxLen;
     }
 };
