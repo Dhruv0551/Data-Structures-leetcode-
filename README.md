@@ -118,6 +118,7 @@
 | [0013-roman-to-integer](https://github.com/Dhruv0551/DSA/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/Dhruv0551/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Dhruv0551/DSA/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/Dhruv0551/DSA/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/Dhruv0551/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Dhruv0551/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Dhruv0551/DSA/tree/master/0142-linked-list-cycle-ii) |
@@ -425,6 +426,7 @@
 | [0032-longest-valid-parentheses](https://github.com/Dhruv0551/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Dhruv0551/DSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Dhruv0551/DSA/tree/master/0058-length-of-last-word) |
+| [0076-minimum-window-substring](https://github.com/Dhruv0551/DSA/tree/master/0076-minimum-window-substring) |
 | [0344-reverse-string](https://github.com/Dhruv0551/DSA/tree/master/0344-reverse-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Dhruv0551/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Dhruv0551/DSA/tree/master/1021-remove-outermost-parentheses) |
@@ -648,6 +650,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/Dhruv0551/DSA/tree/master/0076-minimum-window-substring) |
 | [0219-contains-duplicate-ii](https://github.com/Dhruv0551/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/Dhruv0551/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0904-fruit-into-baskets](https://github.com/Dhruv0551/DSA/tree/master/0904-fruit-into-baskets) |
